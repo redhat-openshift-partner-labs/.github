@@ -3,11 +3,11 @@
 
 > Event-driven lab provisioning platform — request, provision, manage, and decommission lab environments through a fully decoupled, message-driven architecture.
 
-[![Architecture](https://img.shields.io/badge/architecture-event--driven-purple)]()
-[![Status](https://img.shields.io/badge/status-active%20development-blue)]()
-[![Build](https://img.shields.io/badge/build-experimental-darkred)]()
-[![Version](https://img.shields.io/badge/version-v0.x-orange)]()
-[![License](https://img.shields.io/badge/license-Apache2-lightgrey)]()
+[![Architecture](https://img.shields.io/badge/architecture-event--driven-purple?style=for-the-badge)]()
+[![Status](https://img.shields.io/badge/status-active%20development-blue?style=for-the-badge)]()
+[![Build](https://img.shields.io/badge/build-experimental-darkred?style=for-the-badge)]()
+[![Version](https://img.shields.io/badge/version-v0.x-orange?style=for-the-badge)]()
+[![License](https://img.shields.io/badge/license-Apache2-lightgrey?style=for-the-badge)]()
 
 ---
 
